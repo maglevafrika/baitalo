@@ -1,0 +1,13 @@
+{
+  "/dashboard/applicants/page": "app/dashboard/applicants/page.js",
+  "/dashboard/exclusions/page": "app/dashboard/exclusions/page.js",
+  "/dashboard/leaves/page": "app/dashboard/leaves/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/payments/page": "app/dashboard/payments/page.js",
+  "/dashboard/reports/page": "app/dashboard/reports/page.js",
+  "/dashboard/requests/page": "app/dashboard/requests/page.js",
+  "/dashboard/semesters/page": "app/dashboard/semesters/page.js",
+  "/dashboard/settings/page": "app/dashboard/settings/page.js",
+  "/dashboard/students/page": "app/dashboard/students/page.js",
+  "/page": "app/page.js"
+}
